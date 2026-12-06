@@ -48,7 +48,7 @@
     "timeDay": 1735,
     "timeWeek": 1330,
     "timeMonth": 1339,
-    "timeYear": 1163,
+    "timeYear": 1159,
     "dailyMinutesDown": {
       "2026-03-24": 58,
       "2026-04-03": 118,
@@ -110,15 +110,15 @@
     "url": "mail.raksha.ch",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "mail-main-mx",
-    "status": "down",
-    "uptime": "99.74%",
-    "uptimeDay": "99.98%",
-    "uptimeWeek": "78.87%",
-    "uptimeMonth": "89.42%",
-    "uptimeYear": "99.02%",
+    "status": "up",
+    "uptime": "99.72%",
+    "uptimeDay": "78.90%",
+    "uptimeWeek": "76.34%",
+    "uptimeMonth": "88.73%",
+    "uptimeYear": "98.96%",
     "time": 116,
-    "timeDay": 143,
-    "timeWeek": 119,
+    "timeDay": 128,
+    "timeWeek": 118,
     "timeMonth": 118,
     "timeYear": 115,
     "dailyMinutesDown": {
@@ -135,7 +135,8 @@
       "2026-11-30": 773,
       "2026-12-04": 427,
       "2026-12-03": 830,
-      "2026-12-05": 0
+      "2026-12-06": 152,
+      "2026-12-05": 152
     }
   }
 ]
