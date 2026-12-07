@@ -111,11 +111,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "mail-main-mx",
     "status": "down",
-    "uptime": "99.70%",
-    "uptimeDay": "66.46%",
-    "uptimeWeek": "72.06%",
-    "uptimeMonth": "87.63%",
-    "uptimeYear": "98.87%",
+    "uptime": "99.69%",
+    "uptimeDay": "62.41%",
+    "uptimeWeek": "71.48%",
+    "uptimeMonth": "87.50%",
+    "uptimeYear": "98.86%",
     "time": 116,
     "timeDay": 94,
     "timeWeek": 117,
@@ -137,7 +137,7 @@
       "2026-12-03": 830,
       "2026-12-06": 635,
       "2026-12-05": 152,
-      "2026-12-07": 0
+      "2026-12-07": 59
     }
   }
 ]
