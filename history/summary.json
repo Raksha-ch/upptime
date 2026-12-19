@@ -112,10 +112,10 @@
     "slug": "mail-main-mx",
     "status": "down",
     "uptime": "99.56%",
-    "uptimeDay": "77.91%",
-    "uptimeWeek": "78.72%",
-    "uptimeMonth": "82.68%",
-    "uptimeYear": "98.36%",
+    "uptimeDay": "77.65%",
+    "uptimeWeek": "78.10%",
+    "uptimeMonth": "82.54%",
+    "uptimeYear": "98.35%",
     "time": 116,
     "timeDay": 143,
     "timeWeek": 119,
@@ -145,7 +145,7 @@
       "2026-12-16": 492,
       "2026-12-17": 428,
       "2026-12-18": 318,
-      "2026-12-19": 0
+      "2026-12-19": 63
     }
   }
 ]
